@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include madayin *.css
+recursive-include madayin *.csv
+recursive-include madayin *.html
+recursive-include madayin *.ico
+recursive-include madayin *.js
+recursive-include madayin *.json
+recursive-include madayin *.md
+recursive-include madayin *.png
+recursive-include madayin *.py
+recursive-include madayin *.svg
+recursive-include madayin *.txt
+recursive-exclude madayin *.pyc
